@@ -23,7 +23,11 @@ A personal AI system I designed and direct. Its core is a job-application pipeli
 </div>
 
 <div class="card" markdown="1">
-### Pho Ginger Online Ordering Platform
+### [Pho Ginger Online Ordering Platform](https://github.com/tvtrvn/gingercuisine-app)
+
+<figure class="photo">
+<a href="https://gingercuisine.ca"><img src="media/gingercuisine-home.jpg" alt="The homepage of gingercuisine.ca, the ordering website I built for my family's restaurant" loading="lazy"></a>
+</figure>
 
 A production ordering platform for a Toronto restaurant: a customer storefront and a private staff dashboard, built and maintained by me as the sole developer. It includes a self-serve menu manager so the owner can make changes without a developer, and it serves real customers every day.
 
@@ -36,9 +40,11 @@ A production ordering platform for a Toronto restaurant: a customer storefront a
 </div>
 
 <div class="card" markdown="1">
-### Portfolio Analytics Dashboard
+### [Portfolio Analytics Dashboard](https://github.com/tvtrvn/portfolio-analytics-dashboard)
 
 A full-stack analytics platform for four simulated investment portfolios. A NumPy engine computes 11 financial metrics from first principles (including Sharpe ratio, maximum drawdown, beta and value at risk), served through 18 REST endpoints over an 8-table PostgreSQL schema.
+
+**My role:** sole developer (personal project).
 
 <p class="stack">React · TypeScript · Redux Toolkit · Python · FastAPI · PostgreSQL · NumPy</p>
 <p class="links"><a href="https://github.com/tvtrvn/portfolio-analytics-dashboard">Code on GitHub</a></p>
@@ -49,9 +55,15 @@ A full-stack analytics platform for four simulated investment portfolios. A NumP
 </div>
 
 <div class="card" markdown="1">
-### Historical Trade Scenario Simulator
+### [Historical Trade Scenario Simulator](https://github.com/tvtrvn/historical-trade-sim)
+
+<figure class="photo">
+<a href="https://historical-trade-sim.vercel.app"><img src="media/historical-trade-sim-home.jpg" alt="The homepage of the Historical Trade Simulator, showing a sample scenario chart" loading="lazy"></a>
+</figure>
 
 A simulator for "what if I had invested" questions: lump-sum and dollar-cost-averaging scenarios with benchmark comparisons, drawdown charts and a trade ledger. Market data falls back through three sources so it keeps working when a provider fails, and 76 automated tests cover the finance logic, security and data providers.
+
+**My role:** sole developer (personal project).
 
 <p class="stack">React · TypeScript · Python · FastAPI · PostgreSQL · Docker · GitHub Actions</p>
 <p class="links"><a href="https://historical-trade-sim.vercel.app">Live site</a> · <a href="https://github.com/tvtrvn/historical-trade-sim">Code on GitHub</a></p>
