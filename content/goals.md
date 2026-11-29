@@ -25,9 +25,9 @@ What I want to do, and why.
 <a href="why-me.html"><img src="media/why-me-poster.jpg" alt="Opening frame of my Why Me video" loading="lazy"></a>
 </figure>
 
-My 75-second pitch, on the [Why Me page](why-me.html). The story and script came from my own answers about my friend, my switch from nursing to computer science, and my values. I recorded the voice-over myself on my phone in one take and filmed my own clips. It shows communication because I told my "why" in about 75 seconds in my own voice, curiosity because my love of creating and exploring pushed me toward computer science, and agility because I started over in a new field. A classmate told me to spend more time on my own story, like the AI training and Paris, and my instructor told me to spend more time on one project and show my GitHub resume pipeline. Next time I will do both.
+My 75-second pitch, on the [Why Me page](why-me.html). The story and script came from my own answers about my friend, my switch from nursing to computer science, and my values. I recorded the voice-over myself on my phone in one take and filmed my own clips. It shows communication skills because I told my "why" in about 75 seconds in my own voice, and life-long learning because my love of creating and exploring pushed me toward computer science and I started over in a new field. A classmate told me to spend more time on my own story, like the AI training and Paris, and my instructor told me to spend more time on one project and show my GitHub resume pipeline. Next time I will do both.
 
-<ul class="tags"><li>Effective Oral and Written Communication</li><li>Curiosity and Imagination</li><li>Agility and Adaptability</li></ul>
+<ul class="tags"><li>Communication Skills</li><li>Life-Long Learning</li></ul>
 </div>
 </div>
 
@@ -43,7 +43,7 @@ What I'm drawn to, and what I can already do.
 <div class="artifact" markdown="1">
 #### Artifact: my SMART personal development goals
 
-I set six goals in October 2026 for three undergraduate competencies, two for each. Each goal is followed by my progress at the midpoint of the term (October 27, 2026) and an update on November 29, 2026.
+I set six goals in October 2026 for three undergraduate competencies, two for each. I wrote them with the course's earlier list of competencies (the bold headings below); the tags at the end are the closest Lassonde competencies. Each goal is followed by my progress at the midpoint of the term (October 27, 2026) and an update on November 29, 2026.
 
 **Initiative and Entrepreneurship**
 
@@ -62,7 +62,7 @@ I set six goals in October 2026 for three undergraduate competencies, two for ea
 
 I chose the two competencies my self-assessment ranked highest, Initiative and Entrepreneurship (7.00 out of 7) and Agility and Adaptability (6.83), which my supervisor sees as my strength, and Communication (4.57) as the weak spot to fix, because my SWOT and my supervisor both pointed to it. Halfway through, the hardest parts have been tracking my habits, which I mostly kept but did not record, and starting assignments early. For the second half of the term, I will tick the list after each Monday review, write down each start date the day I start, and count my emails every Friday.
 
-<ul class="tags"><li>Initiative and Entrepreneurship</li><li>Agility and Adaptability</li><li>Effective Oral and Written Communication</li></ul>
+<ul class="tags"><li>Economics and Project Management</li><li>Life-Long Learning</li><li>Communication Skills</li></ul>
 </div>
 </div>
 
@@ -88,9 +88,9 @@ At my Copilot workshop in Paris in October, the side discussions focused mainly 
 <div class="artifact" markdown="1">
 #### Artifact: my About Me essay
 
-My story and my top ten values, on the [About Me page](about.html). It is built from my answers to questions about my life, my friend, my values and my story, and I picked and ranked my top ten values with the course's Values Assessment. It shows agility because in 2023 I took a big risk and switched into computer science, initiative because I caught up after starting late with a summer course, projects outside class and daily study, and critical thinking because I worked out what I value and where my values clash, like risk against job security. What surprised me most was that risky tasks came out as my number one value, because I see myself as careful.
+My story and my top ten values, on the [About Me page](about.html). It is built from my answers to questions about my life, my friend, my values and my story, and I picked and ranked my top ten values with the course's Values Assessment. It shows life-long learning because in 2023 I took a big risk and switched into computer science, then caught up after starting late with a summer course, projects outside class and daily study, and problem analysis because I worked out what I value and where my values clash, like risk against job security. What surprised me most was that risky tasks came out as my number one value, because I see myself as careful.
 
-<ul class="tags"><li>Agility and Adaptability</li><li>Initiative and Entrepreneurship</li><li>Critical Thinking and Problem Solving</li></ul>
+<ul class="tags"><li>Life-Long Learning</li><li>Problem Analysis</li></ul>
 </div>
 </div>
 

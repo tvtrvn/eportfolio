@@ -50,7 +50,7 @@ Next, I am looking for a Summer 2027 co-op in software engineering, the career I
 <figcaption>Voice and clips recorded in Paris during a work trip, October 2026. Structured with the Pixar Pitch from LE/COOP 2100, Module 4. More on the <a href="why-me.html">Why Me page</a>.</figcaption>
 </figure>
 
-<ul class="tags"><li>Effective Oral and Written Communication</li><li>Curiosity and Imagination</li><li>Agility and Adaptability</li></ul>
+<ul class="tags"><li>Communication Skills</li><li>Life-Long Learning</li></ul>
 
 **Why these tags:** I told my "why" in about 75 seconds in my own voice, my love of creating and exploring pushed me toward computer science, and I started over in a new field.
 
@@ -100,9 +100,9 @@ I chose two artifacts, one for my story and one for my values.
 
 My About Me artifact is the homepage of the ordering website I built for my family's Vietnamese restaurant in Toronto. It comes from where I am from: a Vietnamese family in Toronto. It is the result of a risk I took, switching into computer science. It is a +5 on my life chart.
 
-<ul class="tags"><li>Initiative and Entrepreneurship</li><li>Curiosity and Imagination</li><li>Accessing and Analyzing Information</li></ul>
+<ul class="tags"><li>Design</li><li>Individual and Teamwork</li></ul>
 
-**Why these tags:** I built it on my own for my family's business, building it is where I get to be creative, and I turned the owner's needs into a working website.
+**Why these tags:** I turned the owner's needs into a working website, and building it is where I get to be creative; and I built it on my own for my family's business.
 
 <figure class="photo">
 <img src="media/paris-eiffel-dusk.jpg" alt="The Eiffel Tower at dusk, photographed during my October 2026 work trip" loading="lazy">
@@ -110,7 +110,7 @@ My About Me artifact is the homepage of the ordering website I built for my fami
 
 My values artifact is a photo I took of the Eiffel Tower at dusk during the trip where I delivered my Copilot workshop. It represents my top value, adventurous and risky tasks: my job sent me to another country to lead a training session in person, and it went great. It also stands for being very involved in social activities (#4), because I met colleagues from other countries there. It stands for advancing within the same organization (#10), because Bel sent me there three months into my co-op. And it connects my values back to where I am from: the French I started learning at four is the French I used at work in Paris.
 
-<ul class="tags"><li>Collaboration Across Networks and Leading With Influence</li><li>Initiative and Entrepreneurship</li></ul>
+<ul class="tags"><li>Individual and Teamwork</li><li>Communication Skills</li></ul>
 
 **Why these tags:** at the offsite I worked with colleagues from other countries, and a sales director in the room changed how he works after my workshop; and I took the risk of leading it in person, in another country.
 
