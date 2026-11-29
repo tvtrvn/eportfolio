@@ -82,7 +82,7 @@ At my Copilot workshop in Paris in October, the side discussions focused mainly 
 
 <ul class="tags"><li>Individual and Teamwork</li></ul>
 
-**Why this tag:** inspirational leadership means leading a group without a formal title, which is the skill I am practising.
+**Why this tag:** inspirational leadership means leading a team without a formal title, which is the teamwork skill I am practising.
 </div>
 
 <div class="artifact" markdown="1">
