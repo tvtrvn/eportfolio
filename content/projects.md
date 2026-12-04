@@ -14,6 +14,10 @@ The project I'm proudest of. It makes me feel like I can take on anything, and i
 
 A personal AI system I designed and direct. Its core is a job-application pipeline of 14 custom skills that analyzes a posting, tailors a resume, and fact-checks every claim against a verified record of my own experience. If the audit finds a claim it can't trace to evidence, the pipeline refuses to package the application. Hooks and a file-based memory carry rules and project state between sessions, and scheduled agents keep an application tracker up to date.
 
+**Result:** since May 2026, it has packaged 132 tailored applications, each with a fact-checked resume (counted December 4, 2026).
+
+**What I learned:** honesty has to be built into the system, not promised. The fact-check is the reason I can trust what it writes, because it refuses to package anything it cannot trace to my real experience. It connects to my goal of becoming a software engineer working in AI, and it is how I am applying for a Summer 2027 co-op.
+
 <p class="stack">Claude Code · custom skills · hooks · scheduled agents · Python</p>
 <p class="links">Private repository, walkthrough available on request.</p>
 
@@ -31,6 +35,10 @@ A personal AI system I designed and direct. Its core is a job-application pipeli
 
 A production ordering platform for a Toronto restaurant: a customer storefront and a private staff dashboard, built and maintained by me as the sole developer. It includes a self-serve menu manager so the owner can make changes without a developer, and it serves real customers every day.
 
+**What I learned:** I can turn what non-technical people need into working software, and when real customers depend on it every day, I test before I ship. It connects to my goal for January to April 2027: finishing four features I planned but have not built yet, one a month.
+
+**Looking back:** what worked is that real customers order through it every day, and the owner changes the menu without a developer. What I would do differently is finish each feature before starting the next one: some features I planned are still sitting unfinished. It taught me that I am good at starting and shipping, but as an engineer I need a system for finishing.
+
 <p class="stack">Next.js · React · TypeScript · MongoDB · Prisma · Redis · Vercel · Playwright</p>
 <p class="links"><a href="https://gingercuisine.ca">Live site</a> · <a href="https://github.com/tvtrvn/gingercuisine-app">Code on GitHub</a></p>
 
@@ -45,6 +53,8 @@ A production ordering platform for a Toronto restaurant: a customer storefront a
 A full-stack analytics platform for four simulated investment portfolios. A NumPy engine computes 11 financial metrics from first principles (including Sharpe ratio, maximum drawdown, beta and value at risk), served through 18 REST endpoints over an 8-table PostgreSQL schema.
 
 **My role:** sole developer (personal project).
+
+**What I learned:** implementing every metric from its formula taught me what the numbers mean instead of trusting a library. It also taught me that a project needs a plan for staying online, not only for being built: the database behind the live demo went down in August 2026, and I chose to keep the code on GitHub rather than rebuild it. It connects to my goal of a Summer 2027 software co-op, where the systems I build have to keep running.
 
 <p class="stack">React · TypeScript · Redux Toolkit · Python · FastAPI · PostgreSQL · NumPy</p>
 <p class="links"><a href="https://github.com/tvtrvn/portfolio-analytics-dashboard">Code on GitHub</a></p>
@@ -64,6 +74,8 @@ A full-stack analytics platform for four simulated investment portfolios. A NumP
 A simulator for "what if I had invested" questions: lump-sum and dollar-cost-averaging scenarios with benchmark comparisons, drawdown charts and a trade ledger. Market data falls back through three sources so it keeps working when a provider fails, and 76 automated tests cover the finance logic, security and data providers.
 
 **My role:** sole developer (personal project).
+
+**What I learned:** how to take one idea all the way from a database to a live website on my own, including automated tests and deployment. It connects to my goal of a Summer 2027 software co-op, where I want to work across the whole stack.
 
 <p class="stack">React · TypeScript · Python · FastAPI · PostgreSQL · Docker · GitHub Actions</p>
 <p class="links"><a href="https://historical-trade-sim.vercel.app">Live site</a> · <a href="https://github.com/tvtrvn/historical-trade-sim">Code on GitHub</a></p>

@@ -27,6 +27,7 @@ PAGES = [
     ("why-me", "why-me.html"),
     ("career", "career.html"),
     ("goals", "goals.html"),
+    ("vision", "vision.html"),
     ("work-portfolio", "work-portfolio.html"),
     ("projects", "projects.html"),
     ("contact", "contact.html"),
@@ -104,7 +105,7 @@ def build():
             current = ' aria-current="page"' if o == out else ""
             nav_items.append(f'        <li><a href="{o}"{current}>{m["nav"]}</a></li>')
         nav = "\n".join(nav_items)
-        html_body = markdown.markdown(body, extensions=["tables", "attr_list", "md_in_html", "toc"])
+        html_body = markdown.markdown(body, extensions=["tables", "attr_list", "md_in_html", "toc", "sane_lists"])
         eyebrow = f'<p class="eyebrow">{meta["eyebrow"]}</p>' if meta.get("eyebrow") else ""
         title = NAME + " — ePortfolio" if stem == "index" else f'{meta["title"]} — {NAME}'
         (OUT / out).write_text(TEMPLATE.format(

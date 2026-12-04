@@ -18,8 +18,8 @@ import urllib.request
 
 DOCS = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).parent / "docs")
 PERSONAL = pathlib.Path.home() / "Desktop/WORKSPACE/JobSearch/career_truth/sections/01_personal.md"
-PAGES = ["index.html", "about.html", "why-me.html", "career.html", "goals.html", "work-portfolio.html", "projects.html", "contact.html"]
-NOT_IN_MENU = {"why-me.html"}  # built and linked from About Me + Home, but left out of the menu
+PAGES = ["index.html", "about.html", "why-me.html", "career.html", "goals.html", "vision.html", "work-portfolio.html", "projects.html", "contact.html"]
+NOT_IN_MENU = {"why-me.html", "vision.html"}  # built and linked from About Me + Home, but left out of the menu
 ALLOWED_WORDS = set("""
 thinh tran eportfolio york lassonde coop le bel groupe canada pho ginger gingercuisine aritzia
 upnxxt riipen codesignal github linkedin netlify vercel mongodb prisma redis postgresql sqlite numpy
@@ -134,6 +134,12 @@ def main():
     for target in NOT_IN_MENU:
         if not any(target in c.links for name, c in parsed.items() if name != target):
             failures.append(f"ORPHAN: no page links to {target}")
+
+    # 4a. numbered lists that continue after a heading must keep their numbers (the SMART goals read 1-6, not
+    # 1, 2, 1, 2, 1, 2; build.py needs the "sane_lists" extension for <ol start="3">)
+    starts = [int(s or 1) for s in re.findall(r'<ol(?: start="(\d+)")?>', corpus["goals.html"])]
+    if starts != [1, 3, 5]:
+        failures.append(f"LIST NUMBERING: goals.html SMART lists start at {starts}, expected [1, 3, 5]")
 
     # 4b. the course: "Never publish placeholder text"
     for name, text in corpus.items():
