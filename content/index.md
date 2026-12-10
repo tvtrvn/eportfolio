@@ -29,7 +29,7 @@ This ePortfolio documents my professional development during my first co-op work
 <li><a href="career.html"><span class="toc-title">B — Career: Education, Experience and Resume</span><span class="toc-desc">York University, my co-op term at Groupe Bel Canada, work history, skills, and a PDF resume</span></a></li>
 <li><a href="goals.html"><span class="toc-title">C — Goals and Portfolios</span><span class="toc-desc">Discover Myself: dreams and goals (including my Vision as an Engineer), interests and skills (my SMART goals and my progress), values and personality, credentials</span></a></li>
 <li><a href="work-portfolio.html"><span class="toc-title">Work Portfolio</span><span class="toc-desc">My co-op role at Groupe Bel Canada: my Paris Copilot workshop, e-learning, a Power BI report and Copilot agents, shared with my supervisor's approval</span></a></li>
-<li><a href="goals.html"><span class="toc-title">D — Reflections</span><span class="toc-desc">On every artifact: what I did, what I learned and how it connects to my goals, written with the Retell, Relate, Reflect method</span></a></li>
+<li><a href="goals.html"><span class="toc-title">D — Reflections</span><span class="toc-desc">On every artifact: what I did, what I learned and how it connects to my goals, written with the Retell, Relate, Reflect method (Ghalayini, 2026)</span></a></li>
 <li><a href="projects.html"><span class="toc-title">E — Projects</span><span class="toc-desc">Selected software projects, each with what I learned and the undergraduate competencies it demonstrates</span></a></li>
 <li><a href="contact.html"><span class="toc-title">Contact</span><span class="toc-desc">Email, LinkedIn and GitHub</span></a></li>
 </ul>
@@ -37,3 +37,9 @@ This ePortfolio documents my professional development during my first co-op work
 **How it's organized:** each project or piece of work is an **artifact**; every artifact gets a **reflection** on what it taught me, and each one says why its competency tags fit; related artifacts are grouped into **collections**, the portfolios under each goal.
 
 <p class="status">Built across the Fall 2026 term: started September 2026, final version December 2026.</p>
+
+<div class="references" markdown="1">
+## References
+
+Ghalayini, M. (2026). *Professional development for co-op students: ePortfolio tool instruction manual* [Course manual]. LE/COOP 2100, Lassonde School of Engineering, York University.
+</div>

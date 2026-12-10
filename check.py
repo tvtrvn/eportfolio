@@ -21,7 +21,7 @@ PERSONAL = pathlib.Path.home() / "Desktop/WORKSPACE/JobSearch/career_truth/secti
 PAGES = ["index.html", "about.html", "why-me.html", "career.html", "goals.html", "vision.html", "work-portfolio.html", "projects.html", "contact.html"]
 NOT_IN_MENU = {"why-me.html", "vision.html"}  # built and linked from About Me + Home, but left out of the menu
 ALLOWED_WORDS = set("""
-thinh tran eportfolio york lassonde coop le bel groupe canada pho ginger gingercuisine aritzia
+thinh tran eportfolio york berkeley educationplanner ghalayini hecklinger eclass lassonde coop le bel groupe canada pho ginger gingercuisine aritzia
 upnxxt riipen codesignal github linkedin netlify vercel mongodb prisma redis postgresql sqlite numpy
 pandas fastapi playwright vitest pytest junit typescript javascript nextjs js expo tailwind css html
 sql redux toolkit docker premiere adobe powerpoint sharepoint microsoft sku skus csrf pptx python

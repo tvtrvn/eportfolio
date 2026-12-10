@@ -14,14 +14,21 @@ description: Thinh Tran's co-op work at Groupe Bel Canada, described in general 
 - Build reporting in Power BI on how employees engage with learning content.
 - Prepare training that helps the team use AI tools in their day-to-day work.
 
+Screens from this work are internal, so I describe them here instead of showing them.
+
 <div class="card" markdown="1">
 ### Artifact: Microsoft 365 Copilot workshop, Paris, October 2026
+
+<figure class="photo">
+<img src="media/paris-eiffel-dusk.jpg" alt="The Eiffel Tower at dusk, photographed during my October 2026 work trip" loading="lazy">
+<figcaption>Paris, October 2026, the trip where I delivered this workshop.</figcaption>
+</figure>
 
 A two-hour workshop I delivered in person to 10–20 colleagues in Paris on October 20, 2026. I learned Microsoft 365 Copilot by using it before I taught it, built the session around live demos, and wrote my own speaker guide, with my supervisor's guidance.
 
 A sales director in the room built weekly PowerPoint decks by hand from a data dump, and they came out inconsistent and sometimes inaccurate. A week later, using the agent-building and prompting techniques from my demos, he had automated it, and he told me it saves him about two hours a week. It shows communication skills, because I taught a technical tool to colleagues in person through live demos, and teamwork, because as an intern with no formal authority I helped a director change how he works.
 
-Side discussions cost me a couple of live demos, so at my second training, before December 18, I will set a discussion time at the end. What it taught me about myself as an engineer: I am really good at AI and its processes, but I need to be mindful of how I show others how to use it, because their knowledge base is different from mine.
+Side discussions cost me a couple of live demos, so at my second training, before December 18, I will set a discussion time at the end. What it taught me about myself as an engineer: I am really good at AI and its processes, but I need to be mindful of how I show others how to use it, because their knowledge base is different from mine. That is the social awareness side of emotional intelligence from Module 7 (*Emotional Intelligence at Work*, n.d.).
 
 <ul class="tags"><li>Communication Skills</li><li>Individual and Teamwork</li></ul>
 </div>
@@ -47,7 +54,7 @@ Side discussions cost me a couple of live demos, so at my second training, befor
 
 **Result:** the report is in use by the team and refreshed every week.
 
-**What I learned:** I learned that a report only helps if the people who use it can keep it running without me. It connects to my communication goal: the refresh guide is written for colleagues who are not technical.
+**What I learned:** check the data before you build on it. One duplicated export made a sign-in total 35 times too high, and every chart built on it would have been wrong. A report also only helps if people can keep it running without me, so I wrote the refresh guide. It connects to my communication goal: the guide is written for colleagues who are not technical.
 
 <ul class="tags"><li>Investigation</li><li>Use of Engineering Tools</li><li>Communication Skills</li></ul>
 
@@ -66,4 +73,10 @@ Side discussions cost me a couple of live demos, so at my second training, befor
 <ul class="tags"><li>Design</li><li>Problem Analysis</li><li>Individual and Teamwork</li></ul>
 
 **Why these tags:** I designed the agents around one rule (a script calculates every number, so the AI only writes the commentary), I started from the sales lead's problem with his metrics, and I worked with him through two rounds of change requests.
+</div>
+
+<div class="references" markdown="1">
+## References
+
+*Emotional intelligence at work: The four domains in practice* [Course page]. (n.d.). LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
 </div>

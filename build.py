@@ -43,7 +43,6 @@ TEMPLATE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
 <title>{title}</title>
 <meta name="description" content="{description}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,7 +68,7 @@ TEMPLATE = """<!doctype html>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-row">
-    <p><strong>{name}</strong> · <a href="mailto:{email}">{email}</a></p>
+    <p><strong>{name}</strong> · <a href="mailto:{email}">{email}</a> · <a href="https://www.linkedin.com/in/thinh-tran111">LinkedIn</a></p>
     <p class="updated">Last updated {updated}</p>
     <p><a class="home-link" href="index.html">&larr; Home</a></p>
   </div>

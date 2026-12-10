@@ -47,7 +47,7 @@ Next, I am looking for a Summer 2027 co-op in software engineering, the career I
 <source src="media/why-me.mp4" type="video/mp4">
 <track kind="captions" src="media/why-me.vtt" srclang="en" label="English" default>
 </video>
-<figcaption>Voice and clips recorded in Paris during a work trip, October 2026. Structured with the Pixar Pitch from LE/COOP 2100, Module 4. More on the <a href="why-me.html">Why Me page</a>.</figcaption>
+<figcaption>Voice and clips recorded in Paris during a work trip, October 2026. Structured with the Pixar Pitch from LE/COOP 2100, Module 4 (<em>Pixar Pitch</em>, n.d.). More on the <a href="why-me.html">Why Me page</a>.</figcaption>
 </figure>
 
 My reflection on this video is on my [Goals page](goals.html#artifact-my-why-me-video).
@@ -70,21 +70,21 @@ Two strengths will help me succeed at York. I learn by building: I caught up in 
 
 ## What I bring to an employer
 
-My Week 2 and Week 3 work gave me an honest picture of what I offer an employer. My personal SWOT analysis lists my strengths: I think I use AI better than most people, and I get things done quickly and efficiently. My manager sees the same thing and describes me as very adaptable. And I have more perseverance than most people. These strengths are why my job flew me to Paris to give an AI training. My opportunities are AI as a new technology and the friends and family who can connect me with the right people. AI is also a threat. The fact that AI can replace me kind of scares me. Learning new tools quickly and teaching other people to use them, particularly in my job at Bel, is how I am currently answering that fear.
+My Week 2 and Week 3 work gave me an honest picture of what I offer an employer. My personal SWOT analysis (Mind Tools, n.d.) lists my strengths: I think I use AI better than most people, and I get things done quickly and efficiently. My manager sees the same thing and describes me as very adaptable. And I have more perseverance than most people. These strengths are why my job flew me to Paris to give an AI training. My opportunities are AI as a new technology and the friends and family who can connect me with the right people. AI is also a threat. The fact that AI can replace me kind of scares me. Learning new tools quickly and teaching other people to use them, particularly in my job at Bel, is how I am currently answering that fear.
 
-I can be unorganized: I leave things to the last minute, lose track of tasks and do not always finish what I start. My professional communication also needs work, and when I asked my manager where, she named emails, and perhaps presenting. My SMART goals set out my plan for both. For organization: one task list that I review every Monday, the task I most want to avoid done first each day, and each LE/COOP 2100 assignment started at least seven days before it is due.
+I can be unorganized: I leave things to the last minute, lose track of tasks and do not always finish what I start. My professional communication also needs work, and when I asked my manager where, she named emails, and perhaps presenting. My SMART goals (Ghalayini, 2026) set out my plan for both. For organization: one task list that I review every Monday, the task I most want to avoid done first each day, and each LE/COOP 2100 assignment started at least seven days before it is due.
 
 For communication: a check of every work email I send outside my team for a greeting, a clear request and no typos, with a count each Friday of how many needed a follow-up. After each training, I also plan to ask attendees about my presenting and fix one thing in the next session. No feedback form went out after Paris, so tighter timing is my own call for next time; the attendee question starts at my next session.
 
-My Week 2 assessments also explain how I work best. My learning style is tactile: I learn by doing. At work, that means I learned Microsoft Copilot by using it before I taught it, and I learned Power BI by building my team's report. It is also why my Paris workshop was built around live demos instead of long manuals, and why I learn new tools through side projects like the restaurant website.
+My Week 2 assessments also explain how I work best. My learning style is tactile: I learn by doing (EducationPlanner.org, n.d.). At work, that means I learned Microsoft Copilot by using it before I taught it, and I learned Power BI by building my team's report. It is also why my Paris workshop was built around live demos instead of long manuals, and why I learn new tools through side projects like the restaurant website.
 
-My communication style is Emotive (32 out of 40), with Supportive close behind (29). The assessment describes the Emotive style as enjoying "a fast paced, enthusiastic environment" and having "a dynamic ability to think quickly", and says Emotives "thrive on involvement with people". I see it when I lead trainings, get colleagues to try new tools, brainstorm quickly with a team and answer live questions. My preferred work environment is remote, with in-person workshops now and then, which is how my co-op works today. The team I thrive in is friendly and supportive, shares one goal, gives me room to teach others and moves fast.
+My communication style is Emotive (32 out of 40), with Supportive close behind (29) (*Communication Style Assessment*, n.d.). The assessment describes the Emotive style as enjoying "a fast paced, enthusiastic environment" and having "a dynamic ability to think quickly", and says Emotives "thrive on involvement with people". I see it when I lead trainings, get colleagues to try new tools, brainstorm quickly with a team and answer live questions. My preferred work environment is remote, with in-person workshops now and then, which is how my co-op works today. The team I thrive in is friendly and supportive, shares one goal, gives me room to teach others and moves fast.
 
 ## What I value
 
-For the Values Assessment, I went through all 96 work and lifestyle values, marked the ones that matter most to me, and chose my top ten in priority order: adventurous or risky tasks (#1), creative tasks (#2), a home-based work setting (#3), being very involved in social activities (#4), time to pursue my interests (#5), a competitive environment (#6), working with colleagues as a team (#7), supportive co-workers (#8), job security (#9) and the opportunity to advance within the same organization (#10). Eight are work values, and two, social activities and time for my interests, are lifestyle values.
+For the Values Assessment, I went through all 96 work and lifestyle values, marked the ones that matter most to me, and chose my top ten in priority order (*Values Assessment*, n.d.): adventurous or risky tasks (#1), creative tasks (#2), a home-based work setting (#3), being very involved in social activities (#4), time to pursue my interests (#5), a competitive environment (#6), working with colleagues as a team (#7), supportive co-workers (#8), job security (#9) and the opportunity to advance within the same organization (#10). Eight are work values, and two, social activities and time for my interests, are lifestyle values.
 
-Following the Values Perspective Reflection, I looked at how I felt about this list, and it surprised me. I see myself as a careful person, yet adventurous and risky tasks came out on top. When I look at my life chart, though, I see that switching into computer science was a risk. Risky tasks mean not knowing whether something is going to work: it may fail, but it could lead to great success. Switching into computer science was a real risk. I had already spent two years at university on other programs, and starting over in a new field meant catching up. I took the risk because I would rather bet on what I love than stay on a path that does not fit.
+Following the Values Perspective Reflection (*Values Perspective Reflection*, n.d.), I looked at how I felt about this list, and it surprised me. I see myself as a careful person, yet adventurous and risky tasks came out on top. When I look at my life chart, though, I see that switching into computer science was a risk. Risky tasks mean not knowing whether something is going to work: it may fail, but it could lead to great success. Switching into computer science was a real risk. I had already spent two years at university on other programs, and starting over in a new field meant catching up. I took the risk because I would rather bet on what I love than stay on a path that does not fit.
 
 My second value is creative tasks (#2). Creativity means letting oneself express one's own experience, not following a specific external rubric, but creating one's own vision. The ordering website for my family's Vietnamese restaurant is my example: I built the customer storefront and a private staff dashboard, and I wrote 22 automated end-to-end tests to check that they work. Real customers now order through something I made: the restaurant reports about 50 customers a day ordering through the site.
 
@@ -98,7 +98,7 @@ The rest of my top ten is about drive and the long term. For me, a competitive e
 
 Job security (#9) and advancing within the same organization (#10) go together for me. Job security and advancement mean I can worry less about having to keep my job and more about how I can best do my job and rise within my career. Bel shows me that both are possible. I joined Bel as a learning technology intern, and three months later my job flew me to Paris to lead a training session. Bel's teams in France, the United States and Spain were very impressed, my use cases will become courses, and I have a workshop in Montreal in December, with possibly more to come.
 
-Three values that matter to me are not on the course's list: hard work and perseverance, always learning, and problem-solving. Perseverance matters to me because of my friend's example, and my catch-up in computer science is where I lived it: the summer course, the projects and the daily studying. Always learning and problem-solving are part of the same story, because catching up meant learning new material and working out how to close the gap.
+Three values that matter to me are not on the course's list (*Values Assessment*, n.d.): hard work and perseverance, always learning, and problem-solving. Perseverance matters to me because of my friend's example, and my catch-up in computer science is where I lived it: the summer course, the projects and the daily studying. Always learning and problem-solving are part of the same story, because catching up meant learning new material and working out how to close the gap.
 
 The clearest conflict in my top ten is between two work values, risky tasks (#1) and job security (#9). My answer for now is to take risks early in my career and build security over time. Between my work and lifestyle values, I see more fit than conflict. Working from home (#3) gives me time for my interests (#5), like my gym routine. And the workshops give my remote job a social side (#4): the Toronto office and Paris, with Montreal coming soon, and possibly New York City. These values shape how I work and behave: I bet on what I love, I get things done quickly and efficiently, and I believe hard work gets noticed.
 
@@ -140,3 +140,21 @@ What Paris taught me is that hard work pays off and that I should not be afraid 
 - GitHub: [github.com/tvtrvn](https://github.com/tvtrvn)
 - Developer portfolio: [thinh-tran-portfoliosite.netlify.app](https://thinh-tran-portfoliosite.netlify.app)
 - Email: [thinhvt99@gmail.com](mailto:thinhvt99@gmail.com)
+
+<div class="references" markdown="1">
+## References
+
+*Communication style assessment* [Course worksheet]. (n.d.). LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
+
+EducationPlanner.org. (n.d.). *What's your learning style? 20 questions*. https://www.educationplanner.org/students/self-assessments/learning-styles
+
+Ghalayini, M. (2026, October 5). *Week 3: Setting goals that actually work* [Course announcement]. LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
+
+Mind Tools. (n.d.). *SWOT analysis worksheet* [Course worksheet]. LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
+
+*Pixar pitch* [Course page]. (n.d.). LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
+
+*Values assessment* [Course worksheet, adapted from F. Hecklinger & B. Curtin, *Training for life*, pp. 38–39]. (n.d.). LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
+
+*Values perspective reflection* [Course worksheet]. (n.d.). LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
+</div>

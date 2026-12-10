@@ -55,7 +55,7 @@ What I'm drawn to, and what I can already do.
 <div class="artifact" markdown="1">
 #### Artifact: my SMART personal development goals
 
-I set six goals in October 2026 for three undergraduate competencies, two for each. I wrote them with the course's earlier list of competencies (the bold headings below); the tags at the end are the closest Lassonde competencies. Each goal is followed by my progress at the midpoint of the term (October 27, 2026) and updates on November 29 and December 4, 2026.
+I set six goals in October 2026 for three undergraduate competencies, two for each (Ghalayini, 2026b). I wrote them with the course's earlier list of competencies (the bold headings below; *Undergraduate Competencies*, n.d.); the tags at the end are the closest Lassonde competencies (Ghalayini, 2026a). Each goal is followed by my progress at the midpoint of the term (October 27, 2026) and updates on November 29 and December 4, 2026.
 
 **Initiative and Entrepreneurship**
 
@@ -100,7 +100,7 @@ I set six goals in October 2026 for three undergraduate competencies, two for ea
     - *Update, December 4:* on December 4 I counted from my sent emails. In the week of November 30, I sent 1 work email, and it did not need a follow-up message to clarify it.
 
 
-I chose the two competencies my self-assessment ranked highest, Initiative and Entrepreneurship (7.00 out of 7) and Agility and Adaptability (6.83), which my supervisor sees as my strength, and Communication (4.57) as the weak spot to fix, because my SWOT and my supervisor both pointed to it. Halfway through, the hardest parts have been tracking my habits, which I mostly kept but did not record, and starting assignments early. For the second half of the term, I will tick the list after each Monday review, write down each start date the day I start, and count my emails every Friday.
+I chose three competencies: the two my self-assessment ranked highest, Initiative and Entrepreneurship (7.00 out of 7) and Agility and Adaptability (6.83), which my supervisor sees as my strength, and Communication (4.57) as the weak spot to fix, because my SWOT (Mind Tools, n.d.) and my supervisor both pointed to it. Halfway through, the hardest parts have been tracking my habits, which I mostly kept but did not record, and starting assignments early. For the second half of the term, I will tick the list after each Monday review, write down each start date the day I start, and count my emails every Friday.
 
 <ul class="tags"><li>Economics and Project Management</li><li>Life-Long Learning</li><li>Communication Skills</li></ul>
 </div>
@@ -118,7 +118,7 @@ What drives how I work.
 
 **Inspirational leadership** (relationship management): helping a group stay focused, even without a formal title.
 
-At my Copilot workshop in Paris in October, the side discussions focused mainly on other AI tools and the ethics of AI. They were great topics and the room was very active, but since we had a time schedule, it was hard to stay on the topic of my applied Copilot training. It cost me a couple of live demos. In my EQ self-assessment, what surprised me was my compassion and my ability to recognize facial expressions. This tells me that I am good at reading a room, but I need to practise steering it, even without a formal title. At my Montreal session (December 15–18), I will keep side tangents short and suggest that we return to those topics after the training, in a designated discussion time.
+At my Copilot workshop in Paris in October, the side discussions focused mainly on other AI tools and the ethics of AI. They were great topics and the room was very active, but since we had a time schedule, it was hard to stay on the topic of my applied Copilot training. It cost me a couple of live demos. In my EQ self-assessment (*Your EQ Self-Assessment*, n.d.), what surprised me was my compassion and my ability to recognize facial expressions. This tells me that I am good at reading a room, but I need to practise steering it, even without a formal title. At my Montreal session (December 15–18), I will keep side tangents short and suggest that we return to those topics after the training, in a designated discussion time.
 
 <ul class="tags"><li>Individual and Teamwork</li></ul>
 
@@ -128,7 +128,7 @@ At my Copilot workshop in Paris in October, the side discussions focused mainly 
 <div class="artifact" markdown="1">
 #### Artifact: my About Me essay
 
-My story and my top ten values, on the [About Me page](about.html). It is built from my answers to questions about my life, my friend, my values and my story, and I picked and ranked my top ten values with the course's Values Assessment. It shows life-long learning because in 2023 I took a big risk and switched into computer science, then caught up after starting late with a summer course, projects outside class and daily study, and problem analysis because I worked out what I value and where my values clash, like risk against job security. What surprised me most was that risky tasks came out as my number one value, because I see myself as careful. It connects to my goal of a Summer 2027 software co-op: it is the story I would tell an employer about where I come from and why I switched.
+My story and my top ten values, on the [About Me page](about.html). It is built from my answers to questions about my life, my friend, my values and my story, and I picked and ranked my top ten values with the course's Values Assessment (*Values Assessment*, n.d.). It shows life-long learning because in 2023 I took a big risk and switched into computer science, then caught up after starting late with a summer course, projects outside class and daily study, and problem analysis because I worked out what I value and where my values clash, like risk against job security. What surprised me most was that risky tasks came out as my number one value, because I see myself as careful. It connects to my goal of a Summer 2027 software co-op: it is the story I would tell an employer about where I come from and why I switched.
 
 <ul class="tags"><li>Life-Long Learning</li><li>Problem Analysis</li></ul>
 </div>
@@ -142,4 +142,20 @@ Evidence of what I've done so far.
 - **Experience:** a co-op term at Groupe Bel Canada, a Florida search-expansion project for Swimingo, a live ordering platform for Pho Ginger, a technical lead role on a Riipen Labs project, and inventory work at Aritzia. Details on the [Career page](career.html#experience).
 - **Projects:** four selected builds on the [Projects page](projects.html).
 - **Certifications:** Mastering Design Patterns with Java and Spring Boot REST API with Java &amp; Gradle (CodeSignal, 2026).
+</div>
+
+<div class="references" markdown="1">
+## References
+
+Ghalayini, M. (2026a). *Professional development for co-op students: ePortfolio tool instruction manual* [Course manual]. LE/COOP 2100, Lassonde School of Engineering, York University.
+
+Ghalayini, M. (2026b, October 5). *Week 3: Setting goals that actually work* [Course announcement]. LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
+
+Mind Tools. (n.d.). *SWOT analysis worksheet* [Course worksheet]. LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
+
+*Undergraduate competencies* [Course page]. (n.d.). LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
+
+*Values assessment* [Course worksheet, adapted from F. Hecklinger & B. Curtin, *Training for life*, pp. 38–39]. (n.d.). LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
+
+*Your EQ self-assessment* [Course page]. (n.d.). LE/COOP 2100: Professional Development for Co-op Students, York University eClass.
 </div>

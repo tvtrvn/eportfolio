@@ -75,7 +75,7 @@ A simulator for "what if I had invested" questions: lump-sum and dollar-cost-ave
 
 **My role:** sole developer (personal project).
 
-**What I learned:** how to take one idea all the way from a database to a live website on my own, including automated tests and deployment. It connects to my goal of a Summer 2027 software co-op, where I want to work across the whole stack.
+**What I learned:** a success message does not mean the data is there. Yahoo sometimes answers "OK" with no prices for a ticker, which stopped my fallback from moving on to the next source. I changed the rule to "the first source with real data wins" and wrote a test for that case. Next time I would test each provider's bad answers before the happy path. It connects to my goal of a Summer 2027 software co-op, where I want to work across the whole stack.
 
 <p class="stack">React · TypeScript · Python · FastAPI · PostgreSQL · Docker · GitHub Actions</p>
 <p class="links"><a href="https://historical-trade-sim.vercel.app">Live site</a> · <a href="https://github.com/tvtrvn/historical-trade-sim">Code on GitHub</a></p>
